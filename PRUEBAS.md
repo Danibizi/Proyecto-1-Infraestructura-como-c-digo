@@ -94,4 +94,5 @@ Qué demuestra: el rol `backup` hace una copia de la base de datos y la guarda e
   curl -s http://www.dani.org/api/lista | grep "Prueba backup"
   ```
 
-* Resultado esperado: después del `DELETE`, el primer `curl` devuelve `[]` (la aplicación no tiene mensajes). El script de restauración termina con `Restauración completada` y el último `curl` muestra la línea `"message": "Prueba backup",`: el mensaje ha vuelto gracias a la copia guardada en nas.
+* Resultado esperado: después del `DELETE`, el primer `curl` devuelve `[]` (la aplicación no tiene mensajes). El script de restauración termina con `Restauración completada` y el último `curl` muestra una línea con `Prueba backup`: el mensaje ha vuelto gracias a la copia guardada en nas.
+
